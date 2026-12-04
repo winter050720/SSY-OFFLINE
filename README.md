@@ -1,2 +1,2 @@
 # SSY-OFFLINE
-Rhythm Game Offline Version
+Data Assets for Rhythm Game Offline Version
